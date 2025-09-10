@@ -1,0 +1,165 @@
+/* Selector universal */
+#s1 * {
+    margin: 0; /* Pregunta de examen */
+}
+
+
+/* Selector de tipo */
+#s1 header {
+    background-color: rgb(125, 129, 247);
+}
+
+
+/* Selector por ID */
+#s1 {
+    border: 1px solid black;
+}
+
+
+/* Selector de clase */
+.bonito {
+   border: 5px groove rgb(243, 245, 170);
+   font: size 15px;
+   font-family: 'Courier New', Courier, monospace;
+}
+
+
+/* Selector clase con tag particular */
+aside.bonito {
+    background-color: rgb(183, 117, 246);
+}
+
+
+/* Selector por atributo */
+#s2 [lang] { /* por lenguaje */
+    background-color: aquamarine;
+}
+
+#s2 [lang='es'] { /* lenguaje especifico */
+    border: 3px solid rgb(150, 250, 150);
+    background-color: rgb(243, 125, 125);
+    color: white;
+}
+
+#s2 [href*="you"] { /* por palabra */
+    background-color: chartreuse;
+}
+
+#s2 [href ^="#"]{ /* comienzo */
+    background-color: rgb(177, 234, 234);
+}
+
+#s2 [href $="mx"]{/* final */
+    border:1px solid rgb(64, 65, 6);
+}
+
+
+/* Selector de lista */ 
+#s1, #s3, #s2 footer { 
+    border-bottom: 5px double greenyellow;
+}
+
+
+/* Selector por descendientes */
+#s3 h2 { /* padre + espacio sin comas + descendiente */
+    color: blueviolet;
+}
+
+
+/* Selector hijos directos > */
+#s3 > h2 {
+    background-color: rgb(179, 255, 162);
+}
+
+
+/* Selector hermano adyascente + */
+#s3 footer + h2 {
+    border: 1px solid black;
+    box-shadow: 8px 8px 8px rgb(249, 162, 100);
+}
+
+
+/* Selector hermano general ~ */
+#s4 header ~ h2 {
+    color: white;
+    background-color: rgb(73, 23, 188);
+}
+
+
+/* Pseudo clase : */ 
+#s4 h2:hover {
+    color:  rgb(73, 23, 188);
+    background-color: rgb(214, 197, 197);
+}
+
+#s4 ul li:first-child {
+    background-color: rgb(226, 180, 201);
+}
+
+#s4 ul li:last-child {
+    background-color: rgb(143, 169, 209);
+}
+
+#s4 ul li:nth-child(3) {
+    background-color: rgba(115, 89, 89, 0.703);
+}
+
+#s4 ol li:nth-child(even) {
+    background-color: rgb(173, 242, 183);
+}
+
+#s4 ol li:nth-child(odd) {
+    background-color: rgb(246, 250, 182);
+}
+
+
+/* Pseudo elementos */
+#s4 p::first-letter {
+    font-size: 100px;
+    font-family: fantasy;
+}
+
+#s4 p::first-line {
+    background-color:  yellow;
+}
+
+
+/* Párrafos */
+#s5 .error {
+    color: rgb(104, 142, 157);
+}
+
+#s5 p {
+    color: rgb(76, 160, 104) !important;
+}
+
+
+/* Cambiar todos los elementos del modelo de caja */
+#s5 p.error{
+    border: 3px double black;
+    padding: 10px;
+    margin: 16px;
+}
+
+#s5 p:first-child {
+    border-top: 5px dotted rgb(153, 92, 70);
+    border-right: 5px solid rgb(141, 146, 64);
+    border-bottom: 5px inset rgb(143, 96, 188);
+    border-left: 5px dashed rgb(96, 96, 160);
+}
+
+#s5 p:nth-child(2) {
+    /* Relleno padding */
+    /* Relleno en los 4 lados */
+    padding: 10px;
+    margin: 10px;
+    /* Relleno 40 arriba/abajo y 10 izq/der */
+    padding: 40 px 40px;
+    margin: 40 px 40px;
+    /* Relleno 40 arriba, 10 izq/der y 80 abajo */
+    padding: 40 px 10px 80px;
+    margin: 40 px 10px 80px;
+    /* Relleno 40 arriba, 50 derecha, 10 abajo y 20 izquierda */
+    padding: 40px 50px 10px 20px;
+    margin: 40px 50px 10px 20px;
+}
